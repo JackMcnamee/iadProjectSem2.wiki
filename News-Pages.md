@@ -1,0 +1,20 @@
+Here is the Top Headlines page which includes all of the major articles in Ireland at that time.
+
+
+Here is the Business Page which consists of the main business articles in Ireland.
+
+
+Here is the Entertainment Page including the entertainment articles in Ireland.
+
+
+Here is the Sports Page which contains the top sports articles in Ireland.
+
+
+Here is the Technology Page which includes the main technology articles in Ireland today.
+
+
+There is also a button on each news page which pulls out a side-menu.
+This allows the user to easily access other news categories from one news page to another, and also go back to the home page.
+
+
+
