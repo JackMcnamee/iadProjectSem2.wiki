@@ -1,3 +1,8 @@
+Welcome to the user guide for the Irish News App I created for my App Development Project.
+
+This is the Home Page which allows the user to access all of the news pages of my app.
+
+
 Here is the Top Headlines page which includes all of the major articles in Ireland at that time.
 
 
