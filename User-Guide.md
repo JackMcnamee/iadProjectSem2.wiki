@@ -4,6 +4,7 @@ This is the Home Page which allows the user to access all of the news pages of m
 <img width="960" alt="homepage jpg" src="https://user-images.githubusercontent.com/37696419/56724017-12a7cc80-6742-11e9-9b0f-6c1a865b6a72.PNG">
 
 Here is the Top Headlines page which includes all of the major articles in Ireland at that time.
+![topHeadlines](https://user-images.githubusercontent.com/37696419/56724126-4b47a600-6742-11e9-93ef-0f7a9dd90b8a.jpg)
 
 
 Here is the Business Page which consists of the main business articles in Ireland.
