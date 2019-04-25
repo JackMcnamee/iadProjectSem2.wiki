@@ -1,7 +1,7 @@
 Welcome to the user guide for the Irish News App I created for my App Development Project.
 
 This is the Home Page which allows the user to access all of the news pages of my app.
-
+<img width="960" alt="homepage jpg" src="https://user-images.githubusercontent.com/37696419/56724017-12a7cc80-6742-11e9-9b0f-6c1a865b6a72.PNG">
 
 Here is the Top Headlines page which includes all of the major articles in Ireland at that time.
 
