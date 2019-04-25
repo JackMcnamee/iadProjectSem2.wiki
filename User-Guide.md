@@ -8,6 +8,7 @@ Here is the Top Headlines page which includes all of the major articles in Irela
 
 
 Here are the remaining pages containing their respective articles: 
+
 Business:
 ![business](https://user-images.githubusercontent.com/37696419/56724304-a4afd500-6742-11e9-9c88-e31e7e1283a0.jpg)
 
